@@ -1,0 +1,14 @@
+{
+    "name": "Raúl Ignacio Cruz Alcalá",
+    "age": "25 años",
+    "role": "Desarrollador de software junior",
+    "summary": "Técnico laboral egresado Cesde, enfocado en construir soluciones útiles y bien pensadas.",
+    "experience": [
+        {
+            "company": "International I&D",
+            "position": "Project manager social media",
+            "from": "Octubre 2021"
+        }
+    
+    ]
+}

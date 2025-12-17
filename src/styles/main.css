@@ -1,0 +1,89 @@
+:root {
+  --bg: #0f0f0f;
+  --card: #1a1a1a;
+  --text: #eaeaea;
+  --muted: #a1a1a1;
+  --border: #2a2a2a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+/*Estilos del header*/
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.header h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.header p {
+  max-width: 600px;
+  margin: 1.5rem auto 0;
+  color: var(--muted);
+}
+
+/*Estilo experiencia*/
+
+.experience h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+/*Estilo tarjeta*/
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #3b82f6;
+}
+
+.card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.card p {
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.card small {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
